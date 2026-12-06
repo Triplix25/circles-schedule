@@ -1,0 +1,20 @@
+[
+  {
+    "Name": "Гитарный кружок",
+    "Leader": "Пупкин Лупа Пупович",
+    "DaysOfWeek": "Пн",
+    "StartTime": "15:05",
+    "EndTime": "16:30",
+    "Room": "21",
+    "AgeGroup": "12-15"
+  },
+  {
+    "Name": "Шахматный клуб",
+    "Leader": "Лупкин Пупа Лупович",
+    "DaysOfWeek": "Ср",
+    "StartTime": "15:00",
+    "EndTime": "16:03",
+    "Room": "21",
+    "AgeGroup": "12"
+  }
+]

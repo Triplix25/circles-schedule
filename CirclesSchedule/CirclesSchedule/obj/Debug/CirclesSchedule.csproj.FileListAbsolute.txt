@@ -1,0 +1,20 @@
+C:\Users\Вячеслав\Desktop\Первая практика\На заказ\Власов\CirclesSchedule\CirclesSchedule\CirclesSchedule\bin\Debug\CirclesSchedule.exe.config
+C:\Users\Вячеслав\Desktop\Первая практика\На заказ\Власов\CirclesSchedule\CirclesSchedule\CirclesSchedule\bin\Debug\CirclesSchedule.exe
+C:\Users\Вячеслав\Desktop\Первая практика\На заказ\Власов\CirclesSchedule\CirclesSchedule\CirclesSchedule\bin\Debug\CirclesSchedule.pdb
+C:\Users\Вячеслав\Desktop\Первая практика\На заказ\Власов\CirclesSchedule\CirclesSchedule\CirclesSchedule\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Вячеслав\Desktop\Первая практика\На заказ\Власов\CirclesSchedule\CirclesSchedule\CirclesSchedule\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Вячеслав\Desktop\Первая практика\На заказ\Власов\CirclesSchedule\CirclesSchedule\CirclesSchedule\obj\Debug\CirclesSchedule.csproj.AssemblyReference.cache
+C:\Users\Вячеслав\Desktop\Первая практика\На заказ\Власов\CirclesSchedule\CirclesSchedule\CirclesSchedule\obj\Debug\CirclesSchedule.MainForm.resources
+C:\Users\Вячеслав\Desktop\Первая практика\На заказ\Власов\CirclesSchedule\CirclesSchedule\CirclesSchedule\obj\Debug\CirclesSchedule.Properties.Resources.resources
+C:\Users\Вячеслав\Desktop\Первая практика\На заказ\Власов\CirclesSchedule\CirclesSchedule\CirclesSchedule\obj\Debug\CirclesSchedule.csproj.GenerateResource.cache
+C:\Users\Вячеслав\Desktop\Первая практика\На заказ\Власов\CirclesSchedule\CirclesSchedule\CirclesSchedule\obj\Debug\CirclesSchedule.csproj.CoreCompileInputs.cache
+C:\Users\Вячеслав\Desktop\Первая практика\На заказ\Власов\CirclesSchedule\CirclesSchedule\CirclesSchedule\obj\Debug\CirclesS.4B1F9A2C.Up2Date
+C:\Users\Вячеслав\Desktop\Первая практика\На заказ\Власов\CirclesSchedule\CirclesSchedule\CirclesSchedule\obj\Debug\CirclesSchedule.exe
+C:\Users\Вячеслав\Desktop\Первая практика\На заказ\Власов\CirclesSchedule\CirclesSchedule\CirclesSchedule\obj\Debug\CirclesSchedule.pdb
+C:\Users\Вячеслав\Desktop\CirclesSchedule\CirclesSchedule\CirclesSchedule\obj\Debug\CirclesSchedule.csproj.AssemblyReference.cache
+C:\Users\Вячеслав\Desktop\CirclesSchedule\CirclesSchedule\CirclesSchedule\obj\Debug\CirclesSchedule.MainForm.resources
+C:\Users\Вячеслав\Desktop\CirclesSchedule\CirclesSchedule\CirclesSchedule\obj\Debug\CirclesSchedule.Properties.Resources.resources
+C:\Users\Вячеслав\Desktop\CirclesSchedule\CirclesSchedule\CirclesSchedule\obj\Debug\CirclesSchedule.csproj.GenerateResource.cache
+C:\Users\Вячеслав\Desktop\CirclesSchedule\CirclesSchedule\CirclesSchedule\obj\Debug\CirclesSchedule.csproj.CoreCompileInputs.cache
+C:\Users\Вячеслав\Desktop\CirclesSchedule\CirclesSchedule\CirclesSchedule\obj\Debug\CirclesSchedule.exe
+C:\Users\Вячеслав\Desktop\CirclesSchedule\CirclesSchedule\CirclesSchedule\obj\Debug\CirclesSchedule.pdb
